@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>БГС ОСИПЕНКО — Жилой комплекс</title>
+		<meta
+			name="description"
+			content="Жилой комплекс БГС Осипенко на ул. Осипенко 90, Петровский район. Кирпично-монолитное строительство, подземный паркинг, детская площадка."
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+		/>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%232a3829'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='18' fill='%23c8913a'>Б</text></svg>"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- ========== NAVBAR ========== -->
+		<header class="navbar" id="navbar">
+			<div class="navbar__inner container">
+				<a href="#hero" class="navbar__logo">
+					<span class="navbar__logo-bgs">БГС</span>
+					<span class="navbar__logo-name">ОСИПЕНКО</span>
+				</a>
+				<nav class="navbar__nav" id="navMenu">
+					<a href="#about" class="navbar__link">О проекте</a>
+					<a href="#architecture" class="navbar__link">Архитектура</a>
+					<a href="#gallery" class="navbar__link">Галерея</a>
+					<a href="#floorplan" class="navbar__link">Планировки</a>
+					<a href="#location" class="navbar__link">Расположение</a>
+					<a href="#contacts" class="navbar__link navbar__link--cta"
+						>Связаться</a
+					>
+				</nav>
+				<button class="navbar__burger" id="burgerBtn" aria-label="Меню">
+					<span></span><span></span><span></span>
+				</button>
+			</div>
+		</header>
+
+		<!-- ========== HERO ========== -->
+		<section class="hero" id="hero">
+			<div class="hero__bg">
+				<img
+					src="assets/images/hero.png"
+					alt="БГС Осипенко — жилой комплекс"
+					class="hero__img"
+				/>
+				<div class="hero__overlay"></div>
+			</div>
+			<div class="hero__content container">
+				<p class="hero__eyebrow reveal">Жилой комплекс · ул. Осипенко 90</p>
+				<h1 class="hero__title reveal">
+					<span class="hero__title-bgs">БГС</span>
+					<span class="hero__title-name">ОСИПЕНКО</span>
+				</h1>
+				<p class="hero__subtitle reveal">
+					Современное жильё в Петровском районе
+				</p>
+				<div class="hero__actions reveal">
+					<a href="#contacts" class="btn btn--primary">Узнать стоимость</a>
+					<a href="#about" class="btn btn--outline">О проекте</a>
+				</div>
+			</div>
+			<a href="#about" class="hero__scroll" aria-label="Вниз">
+				<i class="fa-solid fa-chevron-down"></i>
+			</a>
+		</section>
+
+		<!-- ========== О ПРОЕКТЕ ========== -->
+		<section class="about section" id="about">
+			<div class="container">
+				<div class="section-header reveal">
+					<span class="section-tag">О проекте</span>
+					<h2 class="section-title">Жилой комплекс в Петровском районе</h2>
+					<p class="section-desc">
+						Новый жилой комплекс расположен в самом развитом районе — в
+						окружении всей необходимой инфраструктуры, с продуманной
+						архитектурой и комфортной средой для жизни.
+					</p>
+				</div>
+				<div class="about__grid">
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-layer-group"></i>
+						</div>
+						<div class="about__card-num">4</div>
+						<div class="about__card-label">Этажа</div>
+					</div>
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-door-open"></i>
+						</div>
+						<div class="about__card-num">2</div>
+						<div class="about__card-label">Подъезда</div>
+					</div>
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-building"></i>
+						</div>
+						<div class="about__card-num">30+</div>
+						<div class="about__card-label">Квартир</div>
+					</div>
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-elevator"></i>
+						</div>
+						<div class="about__card-num">2</div>
+						<div class="about__card-label">Лифта</div>
+					</div>
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-square-parking"></i>
+						</div>
+						<div class="about__card-num">30+</div>
+						<div class="about__card-label">Парковочных мест</div>
+					</div>
+					<div class="about__card reveal">
+						<div class="about__card-icon">
+							<i class="fa-solid fa-window-maximize"></i>
+						</div>
+						<div class="about__card-num">100%</div>
+						<div class="about__card-label">Корпусное остекление</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== АРХИТЕКТУРА И БЛАГОУСТРОЙСТВО ========== -->
+		<section class="architecture section" id="architecture">
+			<div class="container">
+				<div class="architecture__layout">
+					<div class="architecture__text">
+						<div class="section-header section-header--left reveal">
+							<span class="section-tag">Архитектура</span>
+							<h2 class="section-title">Архитектура и благоустройство</h2>
+							<p class="section-desc">
+								Архитектурный облик комплекса органично вписывается в городскую
+								среду района — современный кирпич, большие окна и продуманное
+								благоустройство территории.
+							</p>
+						</div>
+						<ul class="architecture__list">
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-block-brick"></i>
+								</div>
+								<div>
+									<strong>Кирпично-монолитная технология</strong>
+									<span>Надёжное и долговечное строительство</span>
+								</div>
+							</li>
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-wind"></i>
+								</div>
+								<div>
+									<strong>Навесные вентилируемые фасады</strong>
+									<span>Современный внешний вид и теплоизоляция</span>
+								</div>
+							</li>
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-children"></i>
+								</div>
+								<div>
+									<strong>Детская площадка</strong>
+									<span>Безопасное пространство для детей</span>
+								</div>
+							</li>
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-square-parking"></i>
+								</div>
+								<div>
+									<strong>Подземный паркинг</strong>
+									<span>Охраняемые машиноместа</span>
+								</div>
+							</li>
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-bicycle"></i>
+								</div>
+								<div>
+									<strong>Велосипедные парковки</strong>
+									<span>Удобная инфраструктура для жильцов</span>
+								</div>
+							</li>
+							<li class="architecture__item reveal">
+								<div class="architecture__item-icon">
+									<i class="fa-solid fa-leaf"></i>
+								</div>
+								<div>
+									<strong>Уборка придомовой территории</strong>
+									<span>Чистота и порядок круглый год</span>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="architecture__visual reveal">
+						<img
+							src="assets/images/render-3.png"
+							alt="Архитектура БГС Осипенко"
+							class="architecture__img"
+						/>
+						<div class="architecture__badge">
+							<i class="fa-solid fa-award"></i>
+							<span>Кирпично-монолитное строительство</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== ГАЛЕРЕЯ ========== -->
+		<section class="gallery section" id="gallery">
+			<div class="container">
+				<div class="section-header reveal">
+					<span class="section-tag">Галерея</span>
+					<h2 class="section-title">Рендеры комплекса</h2>
+				</div>
+			</div>
+			<div class="gallery__slider" id="gallerySlider">
+				<div class="gallery__track" id="galleryTrack">
+					<div class="gallery__slide">
+						<img src="assets/images/render-1.png" alt="Рендер 1" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/render-2.png" alt="Рендер 2" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/render-3.png" alt="Рендер 3" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/render-4.png" alt="Рендер 4" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/render-5.png" alt="Рендер 5" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/aerial.png" alt="Аэросъёмка" />
+					</div>
+					<div class="gallery__slide">
+						<img src="assets/images/playground.png" alt="Детская площадка" />
+					</div>
+				</div>
+				<button
+					class="gallery__btn gallery__btn--prev"
+					id="galleryPrev"
+					aria-label="Назад"
+				>
+					<i class="fa-solid fa-chevron-left"></i>
+				</button>
+				<button
+					class="gallery__btn gallery__btn--next"
+					id="galleryNext"
+					aria-label="Вперёд"
+				>
+					<i class="fa-solid fa-chevron-right"></i>
+				</button>
+				<div class="gallery__dots" id="galleryDots"></div>
+			</div>
+			<!-- Lightbox -->
+			<div class="lightbox" id="lightbox">
+				<button class="lightbox__close" id="lightboxClose">
+					<i class="fa-solid fa-xmark"></i>
+				</button>
+				<button class="lightbox__prev" id="lightboxPrev">
+					<i class="fa-solid fa-chevron-left"></i>
+				</button>
+				<button class="lightbox__next" id="lightboxNext">
+					<i class="fa-solid fa-chevron-right"></i>
+				</button>
+				<div class="lightbox__img-wrap">
+					<img src="" alt="" id="lightboxImg" />
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== ПЛАН ТИПОВОГО ЭТАЖА ========== -->
+		<section class="floorplan section" id="floorplan">
+			<div class="container">
+				<div class="section-header reveal">
+					<span class="section-tag">Планировки</span>
+					<h2 class="section-title">План типового этажа</h2>
+					<p class="section-desc">
+						Продуманные планировки квартир — удобное зонирование, светлые
+						комнаты, современные пропорции пространства.
+					</p>
+				</div>
+				<div class="floorplan__wrap reveal">
+					<img
+						src="assets/images/floorplan.png"
+						alt="План типового этажа БГС Осипенко"
+						class="floorplan__img"
+						id="floorplanImg"
+					/>
+					<button
+						class="floorplan__zoom"
+						id="floorplanZoom"
+						aria-label="Увеличить план"
+					>
+						<i class="fa-solid fa-magnifying-glass-plus"></i>
+						Увеличить план
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== МЕСТОПОЛОЖЕНИЕ ========== -->
+		<section class="location section" id="location">
+			<div class="container">
+				<div class="section-header reveal">
+					<span class="section-tag">Расположение</span>
+					<h2 class="section-title">Местоположение</h2>
+					<p class="section-desc">
+						ул. Осипенко 90, Петровский район — в шаговой доступности от всей
+						необходимой инфраструктуры.
+					</p>
+				</div>
+				<div class="location__grid">
+					<div class="location__info">
+						<div class="location__transport reveal">
+							<div class="location__transport-card">
+								<div class="location__transport-icon">
+									<i class="fa-solid fa-person-walking"></i>
+								</div>
+								<h3>Пешком</h3>
+								<ul>
+									<li><span class="loc-time">~15 мин</span> до школы</li>
+									<li>
+										<span class="loc-time">~10 мин</span> до детского сада
+									</li>
+									<li><span class="loc-time">~5 мин</span> до администрации</li>
+								</ul>
+							</div>
+							<div class="location__transport-card">
+								<div class="location__transport-icon">
+									<i class="fa-solid fa-car"></i>
+								</div>
+								<h3>На автомобиле</h3>
+								<ul>
+									<li><span class="loc-time">~5 мин</span> до Михайловска</li>
+									<li><span class="loc-time">~7 мин</span> до администрации</li>
+								</ul>
+							</div>
+						</div>
+						<div class="location__infra reveal">
+							<h3 class="location__infra-title">Инфраструктура рядом</h3>
+							<div class="location__infra-grid">
+								<div class="location__infra-item">
+									<i class="fa-solid fa-school"></i>
+									<span>Школа</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-children"></i>
+									<span>Детский сад</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-hospital"></i>
+									<span>Поликлиника</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-landmark"></i>
+									<span>ЗАГС</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-building-columns"></i>
+									<span>Банк</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-pills"></i>
+									<span>Аптека</span>
+								</div>
+								<div class="location__infra-item">
+									<i class="fa-solid fa-cart-shopping"></i>
+									<span>Супермаркет</span>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="location__map reveal">
+						<iframe
+							src="https://yandex.ru/map-widget/v1/?ll=74.583409%2C42.893594&z=17&pt=74.583409%2C42.893594,pm2rdm~74.583409,42.893594,text,ОСИПЕНКО%2090"
+							width="100%"
+							height="400"
+							frameborder="0"
+							allowfullscreen="true"
+							style="border-radius: 8px"
+							title="Карта расположения БГС Осипенко"
+						></iframe>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== КОНТАКТЫ ========== -->
+		<section class="contacts section" id="contacts">
+			<div class="container">
+				<div class="section-header reveal">
+					<span class="section-tag">Контакты</span>
+					<h2 class="section-title">Свяжитесь с нами</h2>
+					<p class="section-desc">
+						Оставьте заявку — перезвоним и ответим на все вопросы о проекте,
+						планировках и стоимости.
+					</p>
+				</div>
+				<div class="contacts__layout">
+					<div class="contacts__form-wrap reveal">
+						<form class="contacts__form" id="contactForm" novalidate>
+							<div class="form-group">
+								<label for="formName">Ваше имя</label>
+								<input
+									type="text"
+									id="formName"
+									name="name"
+									placeholder="Как вас зовут?"
+									autocomplete="name"
+									required
+								/>
+								<span class="form-error" id="nameError"
+									>Пожалуйста, введите имя</span
+								>
+							</div>
+							<div class="form-group">
+								<label for="formPhone">Номер телефона</label>
+								<input
+									type="tel"
+									id="formPhone"
+									name="phone"
+									placeholder="+996 XXX XXX XXX"
+									autocomplete="tel"
+									required
+								/>
+								<span class="form-error" id="phoneError"
+									>Пожалуйста, введите номер телефона</span
+								>
+							</div>
+							<button type="submit" class="btn btn--primary btn--full">
+								<i class="fa-solid fa-paper-plane"></i>
+								Перезвоните мне
+							</button>
+						</form>
+					</div>
+					<div class="contacts__info reveal">
+						<div class="contacts__detail">
+							<div class="contacts__detail-icon">
+								<i class="fa-solid fa-phone"></i>
+							</div>
+							<div>
+								<p class="contacts__detail-label">Телефон</p>
+								<a href="tel:+996XXXXXXXXX" class="contacts__detail-value"
+									>+996 XXX XXX XXX</a
+								>
+							</div>
+						</div>
+						<div class="contacts__detail">
+							<div class="contacts__detail-icon">
+								<i class="fa-brands fa-whatsapp"></i>
+							</div>
+							<div>
+								<p class="contacts__detail-label">WhatsApp</p>
+								<a
+									href="https://wa.me/996XXXXXXXXX"
+									target="_blank"
+									rel="noopener"
+									class="contacts__detail-value"
+									>Написать в WhatsApp</a
+								>
+							</div>
+						</div>
+						<div class="contacts__detail">
+							<div class="contacts__detail-icon">
+								<i class="fa-solid fa-location-dot"></i>
+							</div>
+							<div>
+								<p class="contacts__detail-label">Адрес</p>
+								<span class="contacts__detail-value"
+									>ул. Осипенко 90, Петровский район</span
+								>
+							</div>
+						</div>
+						<a
+							href="https://wa.me/996XXXXXXXXX"
+							target="_blank"
+							rel="noopener"
+							class="btn btn--whatsapp"
+						>
+							<i class="fa-brands fa-whatsapp"></i>
+							Написать в WhatsApp
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ========== FOOTER ========== -->
+		<footer class="footer">
+			<div class="container footer__inner">
+				<div class="footer__logo">
+					<span class="navbar__logo-bgs">БГС</span>
+					<span class="navbar__logo-name">ОСИПЕНКО</span>
+				</div>
+				<nav class="footer__nav">
+					<a href="#about">О проекте</a>
+					<a href="#architecture">Архитектура</a>
+					<a href="#gallery">Галерея</a>
+					<a href="#floorplan">Планировки</a>
+					<a href="#location">Расположение</a>
+					<a href="#contacts">Контакты</a>
+				</nav>
+				<p class="footer__copy">© 2025 БГС ОСИПЕНКО. Все права защищены.</p>
+			</div>
+		</footer>
+
+		<!-- ========== МОДАЛЬНОЕ ОКНО СПАСИБО ========== -->
+		<div class="modal" id="thankModal">
+			<div class="modal__box">
+				<button class="modal__close" id="modalClose">
+					<i class="fa-solid fa-xmark"></i>
+				</button>
+				<div class="modal__icon"><i class="fa-solid fa-circle-check"></i></div>
+				<h3 class="modal__title">Спасибо!</h3>
+				<p class="modal__text">
+					Ваша заявка принята. Мы перезвоним вам в ближайшее время.
+				</p>
+				<button class="btn btn--primary" id="modalOk">Хорошо</button>
+			</div>
+		</div>
+
+		<script src="main.js"></script>
+	</body>
+</html>
